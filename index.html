@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الحكواتي — حكايات وروايات من التراث العربي</title>
+<meta name="description" content="الحكواتي: حكايات وروايات من التراث العربي، تُروى بالصورة والصوت.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="stage" aria-hidden="true"></canvas>
+<div class="vignette" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="brand" href="#home" aria-label="الحكواتي">
+    <span class="lantern" aria-hidden="true">
+      <svg viewBox="0 0 64 64" width="34" height="34" role="img" aria-label="فانوس الحكواتي">
+        <path d="M32 4v6" stroke="#C8892F" stroke-width="3" stroke-linecap="round"/>
+        <path d="M24 12h16l-2 5H26z" fill="#C8892F"/>
+        <path d="M22 20h20c3 0 5 2 5 5v18c0 3-2 5-5 5H22c-3 0-5-2-5-5V25c0-3 2-5 5-5z" fill="none" stroke="#C8892F" stroke-width="3"/>
+        <path d="M32 26c4 3 6 6 6 10s-3 7-6 7-6-3-6-7 2-7 6-10z" fill="#F3E7D3" opacity=".85"/>
+        <path d="M26 50h12" stroke="#C8892F" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+    </span>
+    <span class="brand-name">الحكواتي</span>
+  </a>
+  <nav class="nav" aria-label="التنقل">
+    <a href="#home">الرئيسية</a>
+    <a href="#stories">الحكايات</a>
+    <a href="#about">عن الحكواتي</a>
+    <a href="#contact">تواصل</a>
+  </nav>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div class="hero-inner">
+      <p class="kicker">حكايات من التراث العربي</p>
+      <h1>الحكواتي</h1>
+      <p class="lede">
+        نجلس حول الضوء، ونروي ما رواه الأجداد: حكاياتٌ ورواياتٌ من التراث العربي،
+        تُروى بالصورة والصوت، وتُحكى كما تُحكى الحكايات: على مهل.
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="#stories">شاهد الحكايات</a>
+        <a class="btn ghost" href="#about">تعرّف على الحكواتي</a>
+      </div>
+      <p class="hint">حرّك المؤشر حول الفانوس، أو اسحب بإصبعك.</p>
+    </div>
+  </section>
+
+  <section id="stories" class="panel">
+    <div class="panel-head">
+      <h2>الحكايات</h2>
+      <p>حكاياتٌ تُروى في برامج مستقلة، بالعربية والإسبانية والإنجليزية.</p>
+    </div>
+    <div class="grid">
+      <article class="card feature">
+        <div class="frame">
+          <iframe src="https://www.youtube.com/embed/HJsEW64Wkdg"
+                  title="ليل الحكايات — الصياد والجرة المختومة"
+                  loading="lazy" allowfullscreen></iframe>
+        </div>
+        <h3>ليل الحكايات: الصياد والجرة المختومة</h3>
+        <p>على شاطئٍ هادئ عند الفجر، يرمي الصياد شبكته فلا تعود إلا بجرةٍ نحاسية مختومة.</p>
+        <a class="more" href="https://www.youtube.com/watch?v=HJsEW64Wkdg" target="_blank" rel="noopener">شاهد على يوتيوب</a>
+      </article>
+      <article class="card soon">
+        <h3>حكاياتٌ في الطريق</h3>
+        <p>نُعِدّ حكاياتٍ جديدة من التراث، تُروى كما تستحق أن تُروى.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="about" class="panel">
+    <div class="panel-head">
+      <h2>عن الحكواتي</h2>
+    </div>
+    <div class="about-body">
+      <p>
+        الحكواتي حكّاءٌ يجلس في آخر الليل، يفتح فانوسه ويبدأ. لا يعلّم لغةً ولا يشرح درسًا،
+        بل يروي حكايةً من التراث العربي: من ألف ليلة وليلة، ومن كليلة ودمنة، ومن حكاياتٍ
+        تناقلتها الألسن جيلًا بعد جيل.
+      </p>
+      <p>
+        نصنع كل حكاية بالصورة والصوت، في برامج لكل لسان: برنامجٌ عربي، وبرنامجٌ إسباني،
+        وبرنامجٌ إنجليزي، ولكل برنامج عالمه وشخصياته. والحكايات من التراث، فهي ملكٌ للناس.
+      </p>
+    </div>
+  </section>
+
+  <section id="contact" class="panel">
+    <div class="panel-head">
+      <h2>تواصل</h2>
+      <p>نُسعد بسماعك: رأيٌ، أو اقتراح حكاية، أو سؤال.</p>
+    </div>
+    <div class="contact-grid">
+      <a class="contact-item" href="mailto:infomail.atg@gmail.com">
+        <span class="label">البريد</span>
+        <span class="value">infomail.atg@gmail.com</span>
+      </a>
+      <!-- مكان رقم الواتساب: يُضاف هنا بمجرد وصول الرقم -->
+      <div class="contact-item" id="whatsapp-slot" data-pending="true" aria-disabled="true">
+        <span class="label">واتساب</span>
+        <span class="value">مجموعة الحكواتي — يُضاف قريبًا</span>
+      </div>
+      <a class="contact-item" href="https://www.youtube.com/channel/UCXWieisMUuhaCw1OyOOEePg" target="_blank" rel="noopener">
+        <span class="label">يوتيوب</span>
+        <span class="value">@hakawati.channel</span>
+      </a>
+      <a class="contact-item" href="https://www.instagram.com/hakawati.tv/" target="_blank" rel="noopener">
+        <span class="label">إنستجرام</span>
+        <span class="value">hakawati.tv</span>
+      </a>
+      <a class="contact-item" href="https://www.tiktok.com/@hakawati.tv" target="_blank" rel="noopener">
+        <span class="label">تيك توك</span>
+        <span class="value">hakawati.tv</span>
+      </a>
+      <a class="contact-item" href="https://www.facebook.com/profile.php?id=61597467418411" target="_blank" rel="noopener">
+        <span class="label">فيسبوك</span>
+        <span class="value">الحكواتي</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>الحكواتي — حكايات وروايات من التراث العربي</span>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="scene.js"></script>
+</body>
+</html>
